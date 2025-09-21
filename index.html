@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <title>Bear Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Bear Store</div>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>Produtos</li>
+                <li>Contatos</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+     <div class="tech-circle">
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+     </div>
+
+<div class="list">
+        <div class="item active ">
+            <div class="product-img">
+                <img src="./img/apple-watch.png" alt="Apple Watch">
+            </div>
+            <div class="content">
+                <p class="product-tag">O MUNDO EM SEUS PULSOS</p>
+                <p class="product-name">Apple Watch Séries 10</p>
+                <p class="description">O novo Apple  Watch está prestes a revolucionar a maneira como interagimos com a tecnologia. Seu design elegante e moderno certamente chamará a atenção de todos ao seu redor. Com uma tela vibrante e intuitiva, a navegação será uma experiência prazerosa e fácil. Além disso, suas funcionalidades avançadas de saúde e bem-estar prometem monitorar e aprimorar sua qualidade de vida. Este lançamento representa um marco importante no mundo dos dispositivos vestíveis.</p>
+                <button class="btn">Compre Agora</button>
+            </div>
+        </div>
+
+        <div class="item ">
+            <div class="product-img">
+                <img src="./img/air-pods.png" alt="Air Pods">
+            </div>
+            <div class="content">
+                <p class="product-tag">A Mágica do Som Imersivo</p>
+                <p class="product-name">Air Pods Max</p>
+                <p class="description">Mergulhe em uma experiência sonora sem igual com os AirPods Max. Projetados para um conforto acústico e ajuste impecável, eles combinam áudio de alta fidelidade com um poderoso Cancelamento Ativo de Ruído. O resultado? Um som rico, profundo e imersivo, onde cada nota é ouvida com clareza absoluta. A magia Apple que você já conhece, agora na sua forma mais pura de ouvir.</p>
+                <button class="btn">Compre Agora</button>
+            </div>
+        </div>
+
+        <div class="item ">
+            <div class="product-img">
+                <img src="./img/vision-pro.png" alt="Apple Vision Pro">
+            </div>
+            <div class="content">
+                <p class="product-tag">Apple Vision Pro: A Janela para a Computação Espacial</p>
+                <p class="product-name">Apple Vision Pro</p>
+                <p class="description">Com o Apple Vision Pro, a imersão digital atinge um novo patamar de sofisticação. A tecnologia de realidade aumentada se funde harmoniosamente com o mundo físico, proporcionando experiências incrivelmente vívidas. A interface intuitiva e o design elegante prometem revolucionar a forma como interagimos com a tecnologia. Prepare-se para uma nova era de possibilidades com este dispositivo inovador.</p>
+                <button class="btn">Compre Agora</button>
+            </div>
+        </div>
+
+     </div>
+     <div class="arrows">
+        <button class="arrow-btn" id="prev">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#fff" class="bi bi-caret-left" viewBox="0 0 16 16">
+  <path d="M10 12.796V3.204L4.519 8zm-.659.753-5.48-4.796a1 1 0 0 1 0-1.506l5.48-4.796A1 1 0 0 1 11 3.204v9.592a1 1 0 0 1-1.659.753"/>
+</svg>
+        </button>
+
+        <button class="arrow-btn" id="next">
+           <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#fff" class="bi bi-caret-right" viewBox="0 0 16 16">
+  <path d="M6 12.796V3.204L11.481 8zm.659.753 5.48-4.796a1 1 0 0 0 0-1.506L6.66 2.451C6.011 1.885 5 2.345 5 3.204v9.592a1 1 0 0 0 1.659.753"/>
+</svg>
+        </button>
+
+     </div>
+
+     <div class="indicators">
+        <div class="numbers">01</div>
+       <div class="dots ">
+        <div class="dot active"></div>
+        <div class="dot "></div>
+        <div class="dot "></div>
+       </div>
+     </div>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
